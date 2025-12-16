@@ -1,0 +1,35 @@
+        <!doctype html>
+        <html>
+        <head>
+          <meta charset="utf-8" />
+          <title>Admin Platform (Minimal)</title>
+          <style>
+            body { font-family: Arial, sans-serif; max-width: 800px; margin: 2rem auto; padding: 1rem; }
+            pre { background:#f4f4f4; padding:1rem; }
+            button { padding: 0.5rem 1rem; margin: 0.25rem; }
+          </style>
+        </head>
+        <body>
+          <h1>Admin Platform (Minimal)</h1>
+          <p>This is a minimal static frontend that links to the API. Use an API client (curl / Postman) for admin actions.</p>
+          <div>
+            <h2>Sample curl commands</h2>
+            <pre>
+# List users
+curl -H "X-Role: admin" http://localhost:8000/api/v1/admin/users
+
+# Get user by id
+curl -H "X-Role: admin" http://localhost:8000/api/v1/admin/users/2
+
+# Verify therapist
+curl -X PATCH -H "X-Role: admin" http://localhost:8000/api/v1/admin/therapists/2/verify
+
+# Metrics
+curl -H "X-Role: admin" http://localhost:8000/api/v1/admin/metrics
+
+# Subscriptions
+curl -H "X-Role: admin" http://localhost:8000/api/v1/admin/subscriptions
+            </pre>
+          </div>
+        </body>
+        </html>
